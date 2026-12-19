@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>智慧农业 · 黑土粮仓科普平台</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%232e6b3e'/%3E%3Cpath d='M16 24V13M16 15c0-4 3-6 7-6 0 4-3 6-7 6zM16 18c0-3.5-2.6-5.2-6-5.2 0 3.5 2.6 5.2 6 5.2z' stroke='%23fff' stroke-width='1.8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body data-page="smart">
+
+  <div class="topbar">
+    <div class="container">
+      <span>吉林 · 世界黄金玉米带，87% 以上耕地是黑土地</span>
+      <span>静态网站设计课程作品 ｜ 本页监测数据为前端模拟</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V10"/><path d="M12 12c0-4 3-7 8-7 0 5-3 7-8 7z"/><path d="M12 15c0-3.4-2.5-5-7-5 0 4 2.6 5 7 5z"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>黑土粮仓科普平台</strong>
+          <em>Black Soil Granary · 吉林梨树模式与智慧农业</em>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="展开菜单"><span></span><span></span><span></span></button>
+      <nav class="main-nav">
+        <a data-nav="home" href="../index.html">首页</a>
+        <a data-nav="about" href="about.html">黑土概况</a>
+        <a data-nav="tech" href="technology.html">保护技术</a>
+        <a data-nav="smart" href="smart.html">智慧农业</a>
+        <a data-nav="data" href="data.html">数据看粮</a>
+        <a data-nav="news" href="news.html">资讯案例</a>
+        <a data-nav="contact" href="contact.html">预约反馈</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero smart">
+    <div class="container">
+      <div class="breadcrumb"><a href="../index.html">首页</a> / 智慧农业</div>
+      <h1>从“靠天吃饭”到“知天而作”</h1>
+      <p>物联网、遥感、无人机和大数据并不遥远，它们在田间主要解决四个问题：地里缺不缺水、有没有虫病、作业精不精准、管理有没有记录。</p>
+    </div>
+  </section>
+
+  <!-- 模拟看板 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-label">交互演示</span>
+        <h2>一块示范田的模拟监测看板</h2>
+        <p>以下数值由页面 JavaScript 随机波动生成，仅用于演示数据展示效果，不连接真实传感器。</p>
+      </div>
+
+      <div class="gauge-grid" data-live-gauge>
+        <div class="gauge reveal" data-g="temp" data-unit="℃" data-pct="58">
+          <div class="g-label">10cm 地温</div>
+          <div class="g-value">--</div>
+          <div class="g-bar"><i style="width:58%"></i></div>
+          <div class="g-state">处于春播适宜区间</div>
+        </div>
+        <div class="gauge reveal" data-g="moisture" data-unit="%" data-pct="64">
+          <div class="g-label">土壤体积含水率</div>
+          <div class="g-value">--</div>
+          <div class="g-bar"><i style="width:64%"></i></div>
+          <div class="g-state">墒情适宜，暂不需要灌溉</div>
+        </div>
+        <div class="gauge reveal" data-g="ph" data-unit="" data-pct="60">
+          <div class="g-label">土壤 pH（模拟）</div>
+          <div class="g-value">--</div>
+          <div class="g-bar"><i style="width:60%"></i></div>
+          <div class="g-state">弱酸性，适合玉米生长</div>
+        </div>
+        <div class="gauge reveal" data-g="light" data-unit="lux" data-pct="72">
+          <div class="g-label">光照强度</div>
+          <div class="g-value">--</div>
+          <div class="g-bar"><i style="width:72%"></i></div>
+          <div class="g-state">光照充足</div>
+        </div>
+      </div>
+
+      <div class="chart-card reveal">
+        <h3>近 24 小时土壤含水率变化（模拟）</h3>
+        <p class="chart-sub">单位：% ｜ 曲线由前端按昼夜波动叠加随机扰动生成，刷新页面会重新生成</p>
+        <div class="chart-box">
+          <canvas id="moistureLine" style="width:100%;"></canvas>
+        </div>
+        <div class="chart-legend">
+          <span><i style="background:#2e6b3e;"></i>土壤体积含水率</span>
+          <span>说明：真实平台通常还会叠加降雨、灌溉、蒸发和未来天气预报。</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 系统组成 -->
+  <section class="section alt">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="section-label">田间系统</span>
+        <h2>一套智慧农业方案通常包含什么</h2>
+      </div>
+      <div class="card-grid grid-2">
+        <div class="tech-card reveal">
+          <div class="thumb"><img src="../images/banner-smart.jpg" alt="田间墒情监测站"></div>
+          <div class="body">
+            <h3>墒情与气象监测站</h3>
+            <p>埋入不同土层的传感器记录温度、湿度，小型气象站记录降雨、风速和光照，通过无线网络上传，帮助判断播种、灌溉和排涝时机。</p>
+          </div>
+        </div>
+        <div class="tech-card reveal">
+          <div class="thumb"><img src="../images/drone.jpg" alt="植保无人机作业"></div>
+          <div class="body">
+            <h3>无人机植保与遥感巡田</h3>
+            <p>多旋翼无人机可进行精准喷洒、撒肥和农田航拍；多光谱影像能辅助发现缺肥、病斑和积水区域，减少“整块地一刀切”的投入。</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-grid grid-3" style="margin-top:24px;">
+        <div class="icon-card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>虫情测报灯</h3>
+          <p>诱集并拍照识别主要害虫，结合气象条件预测发生趋势，指导适期用药，减少盲目打药次数。</p>
+        </div>
+        <div class="icon-card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/></svg></div>
+          <h3>智能灌溉与水肥一体化</h3>
+          <p>根据墒情和作物生育期按需供水供肥，阀门、水泵可远程控制，适合井灌区、合作社连片地块和设施农业。</p>
+        </div>
+        <div class="icon-card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M7 12h4M7 9h7"/></svg></div>
+          <h3>农业数据平台与作业记录</h3>
+          <p>把地块、农机、农资、作业时间和产量归档，形成可追溯的田间档案，也便于合作社管理和项目验收。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用流程 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-label">落地思路</span>
+        <h2>合作社引入时可以分四步走</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <h4>先记数据</h4>
+          <p>从地块档案、播种施肥和产量记录开始，不必一上来就采购全套设备，先把基础台账建起来。</p>
+        </div>
+        <div class="step reveal">
+          <h4>单点试验</h4>
+          <p>选择一块条件有代表性的地，安装墒情设备或开展无人机作业对比，核算投入与省工、增产效果。</p>
+        </div>
+        <div class="step reveal">
+          <h4>连片推广</h4>
+          <p>验证有效后再扩大到合作社连片地块，统一农机调度、农资采购和作业标准，降低单位成本。</p>
+        </div>
+        <div class="step reveal">
+          <h4>持续改进</h4>
+          <p>结合产量和土壤检测数据调整品种、密度、施肥与耕作方式，让数据真正用于下一季决策。</p>
+        </div>
+      </div>
+      <div class="cta-band reveal" style="margin-top:48px;">
+        <div>
+          <h2>想在答辩时演示表单与数据记录？</h2>
+          <p>“预约反馈”页包含单选、多选、下拉框、手机号校验和本地提交记录，可直接操作。</p>
+        </div>
+        <a class="btn btn-gold" href="contact.html">前往表单页</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-about">
+          <a class="brand" href="../index.html">
+            <span class="brand-mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V10"/><path d="M12 12c0-4 3-7 8-7 0 5-3 7-8 7z"/><path d="M12 15c0-3.4-2.5-5-7-5 0 4 2.6 5 7 5z"/></svg>
+            </span>
+            <span class="brand-text"><strong>黑土粮仓科普平台</strong><em>课程设计 · 教学演示</em></span>
+          </a>
+          <p>围绕吉林黑土地保护、梨树模式与智慧农业的静态科普网站，用于静态网站设计课程考核。模拟数据与虚构案例仅用于交互演示。</p>
+        </div>
+        <div>
+          <h4>快速导航</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">黑土概况</a></li>
+            <li><a href="technology.html">保护技术</a></li>
+            <li><a href="smart.html">智慧农业</a></li>
+            <li><a href="data.html">数据看粮</a></li>
+            <li><a href="news.html">资讯案例</a></li>
+            <li><a href="contact.html">预约反馈</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>资料与说明</h4>
+          <ul class="footer-contact">
+            <li><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>吉林省中部黑土区（教学网站，非真实办公地址）</span></li>
+            <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>demo@blacksoil.local（演示邮箱，不会真实发信）</span></li>
+            <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>资料整理截至 2025 年初，以官方最新发布为准</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+        <span>© 2026 黑土粮仓科普平台 · 静态网站设计期末作品</span>
+        <span>HTML + CSS + 原生 JavaScript，无前端框架，可离线打开</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" aria-label="返回顶部">
+    <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+  <script src="../js/main.js"></script>
+</body>
+</html>

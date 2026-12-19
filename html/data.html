@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>数据看粮 · 黑土粮仓科普平台</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%232e6b3e'/%3E%3Cpath d='M16 24V13M16 15c0-4 3-6 7-6 0 4-3 6-7 6zM16 18c0-3.5-2.6-5.2-6-5.2 0 3.5 2.6 5.2 6 5.2z' stroke='%23fff' stroke-width='1.8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body data-page="data">
+
+  <div class="topbar">
+    <div class="container">
+      <span>吉林 · 世界黄金玉米带，87% 以上耕地是黑土地</span>
+      <span>静态网站设计课程作品 ｜ 官方数据与演示数据已分别标注</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V10"/><path d="M12 12c0-4 3-7 8-7 0 5-3 7-8 7z"/><path d="M12 15c0-3.4-2.5-5-7-5 0 4 2.6 5 7 5z"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>黑土粮仓科普平台</strong>
+          <em>Black Soil Granary · 吉林梨树模式与智慧农业</em>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="展开菜单"><span></span><span></span><span></span></button>
+      <nav class="main-nav">
+        <a data-nav="home" href="../index.html">首页</a>
+        <a data-nav="about" href="about.html">黑土概况</a>
+        <a data-nav="tech" href="technology.html">保护技术</a>
+        <a data-nav="smart" href="smart.html">智慧农业</a>
+        <a data-nav="data" href="data.html">数据看粮</a>
+        <a data-nav="news" href="news.html">资讯案例</a>
+        <a data-nav="contact" href="contact.html">预约反馈</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero data">
+    <div class="container">
+      <div class="breadcrumb"><a href="../index.html">首页</a> / 数据看粮</div>
+      <h1>用数据看“大国粮仓”里的吉林分量</h1>
+      <p>本页产量、面积等来自国家统计局和吉林省官方发布；土壤有机质与种植结构图表为教学演示或示意数据，已在标题中注明，不作为学术结论。</p>
+    </div>
+  </section>
+
+  <!-- 核心指标 -->
+  <section class="section tight">
+    <div class="container">
+      <div class="stat-grid" style="grid-template-columns:repeat(4,1fr);">
+        <div class="chart-card reveal" style="text-align:center;">
+          <div class="num" style="font-family:var(--serif);font-size:36px;font-weight:700;color:var(--green-700);">853.2</div>
+          <div style="color:var(--muted);font-size:14px;margin-top:6px;">2024 粮食总产（亿斤）</div>
+        </div>
+        <div class="chart-card reveal" style="text-align:center;">
+          <div class="num" style="font-family:var(--serif);font-size:36px;font-weight:700;color:var(--green-700);">971.7</div>
+          <div style="color:var(--muted);font-size:14px;margin-top:6px;">2024 粮食单产（斤/亩）</div>
+        </div>
+        <div class="chart-card reveal" style="text-align:center;">
+          <div class="num" style="font-family:var(--serif);font-size:36px;font-weight:700;color:var(--green-700);">8780.7</div>
+          <div style="color:var(--muted);font-size:14px;margin-top:6px;">粮食播种面积（万亩）</div>
+        </div>
+        <div class="chart-card reveal" style="text-align:center;">
+          <div class="num" style="font-family:var(--serif);font-size:36px;font-weight:700;color:var(--gold-600);">第 4 位</div>
+          <div style="color:var(--muted);font-size:14px;margin-top:6px;">粮食总产全国排位</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图表区 -->
+  <section class="section" style="padding-top:36px;">
+    <div class="container">
+      <div class="card-grid grid-2">
+        <div class="chart-card reveal">
+          <h3>吉林粮食总产量（2020—2024）</h3>
+          <p class="chart-sub">单位：亿斤 ｜ 数据来源：国家统计局年度公告、吉林省人民政府网</p>
+          <div class="chart-box">
+            <canvas data-chart="bar" data-config='{"labels":["2020","2021","2022","2023","2024"],"data":[760.6,807.84,816.16,837.3,853.2],"unit":"亿斤","height":300}'></canvas>
+          </div>
+        </div>
+        <div class="chart-card reveal">
+          <h3>土壤有机质变化趋势（教学示意）</h3>
+          <p class="chart-sub">单位：g/kg ｜ 假设同一地块、初始值相同，仅用于展示“秸秆还田 vs 常规种植”的长期差异，非实测数据</p>
+          <div class="chart-box">
+            <canvas data-chart="line" data-config='{"labels":["2019","2020","2021","2022","2023","2024"],"series":[{"name":"秸秆还田+轮作（示意）","data":[28.5,28.9,29.4,29.9,30.5,31.1],"color":"#2e6b3e","area":true},{"name":"常规种植（示意）","data":[28.5,28.4,28.3,28.1,27.9,27.8],"color":"#c8963e"}],"min":26,"max":32,"height":300}'></canvas>
+          </div>
+          <div class="chart-legend">
+            <span><i style="background:#2e6b3e;"></i>秸秆还田 + 轮作（示意）</span>
+            <span><i style="background:#c8963e;"></i>常规种植（示意）</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-grid grid-2" style="margin-top:24px;">
+        <div class="chart-card reveal">
+          <h3>主要作物播种结构（教学示意）</h3>
+          <p class="chart-sub">非官方比例，仅用于演示环形图；实际结构以统计年鉴为准</p>
+          <div class="chart-box">
+            <canvas data-chart="doughnut" data-config='{"items":[{"name":"玉米","value":72,"color":"#2e6b3e"},{"name":"水稻","value":12,"color":"#7fae83"},{"name":"大豆","value":11,"color":"#c8963e"},{"name":"其他","value":5,"color":"#c9bfa6"}],"height":280}'></canvas>
+          </div>
+        </div>
+        <div class="chart-card reveal">
+          <h3>这些数字说明什么</h3>
+          <p class="chart-sub">结合公开报道整理的几点解读</p>
+          <ul class="check-list" style="margin-top:6px;">
+            <li><span><strong>单产领先：</strong>2024 年吉林粮食单产 971.7 斤/亩，居粮食主产省第一位，增产更多依靠提单产而非单纯扩面积。</span></li>
+            <li><span><strong>黑土是底盘：</strong>吉林 87% 以上耕地是黑土地，90% 以上粮食产自黑土地，地力保护与产能提升直接相关。</span></li>
+            <li><span><strong>保护性耕作扩面：</strong>全省保护性耕作面积超过 3800 万亩，居全国首位，秸秆覆盖免耕等技术持续推广。</span></li>
+            <li><span><strong>机械化水平高：</strong>主要农作物综合机械化率达到 94.5%，为规模化保护性耕作提供了装备基础。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据表 -->
+  <section class="section alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-label">年度数据</span>
+        <h2>近五年吉林粮食产量明细</h2>
+        <p>总产数据来自国家统计局公告及吉林省政府、省农业农村厅公开信息；同比增量按相邻两年总产计算。</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>年份</th>
+              <th class="num">粮食总产（亿斤）</th>
+              <th class="num">同比增量（亿斤）</th>
+              <th class="num">单产（斤/亩）</th>
+              <th>备注</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>2020</td><td class="num">760.6</td><td class="num">—</td><td class="num">—</td><td>约 3803.17 万吨换算</td></tr>
+            <tr><td>2021</td><td class="num">807.84</td><td class="num">+47.24</td><td class="num">—</td><td>首次跨上 800 亿斤台阶</td></tr>
+            <tr><td>2022</td><td class="num">816.16</td><td class="num">+8.32</td><td class="num">—</td><td>连续两年稳定在 800 亿斤以上</td></tr>
+            <tr><td>2023</td><td class="num">837.30</td><td class="num">+21.14</td><td class="num">958.2</td><td>总产由全国第五位升至第四位</td></tr>
+            <tr><td>2024</td><td class="num">853.20</td><td class="num">+15.90</td><td class="num">971.7</td><td>首次跨上 850 亿斤台阶，播种面积 8780.7 万亩</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:12.5px;color:var(--muted-light);margin-top:14px;">注：“—”表示本页未核实到同口径单产数据，未作估算填充；万吨与亿斤按 1 万吨＝2000 万斤换算，保留一位小数。</p>
+
+      <div class="chart-card reveal" style="margin-top:30px;">
+        <h3>资料来源（可点击核对原文）</h3>
+        <ul style="margin-top:12px;display:grid;gap:10px;font-size:14px;">
+          <li>· <a href="http://agri.jl.gov.cn/xw/stdt/202412/t20241216_3345838.html" target="_blank" rel="noopener">吉林省农业农村厅：《2024年吉林省粮食总产853.2亿斤 再创历史新高》</a></li>
+          <li>· <a href="https://www.jl.gov.cn/szfzt/jlssxsxnyxdh/gzjz/202312/t20231229_2941252.html" target="_blank" rel="noopener">吉林省人民政府网：《837.3亿斤！吉林为了中国人的餐桌有多拼？》（含 2021—2023 年产量）</a></li>
+          <li>· <a href="http://www.jaas.com.cn/index/descript_kjxx.php?sid=656" target="_blank" rel="noopener">吉林省农业科学院：《吉林：护好黑土地 端稳“金饭碗”》（黑土占比、保护性耕作、机械化率）</a></li>
+          <li>· <a href="https://szb.farmer.com.cn/2022/20220625/20220625_003/20220625_003_1.htm" target="_blank" rel="noopener">农民日报：《中华人民共和国黑土地保护法》全文（2022 年 8 月 1 日施行）</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-about">
+          <a class="brand" href="../index.html">
+            <span class="brand-mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V10"/><path d="M12 12c0-4 3-7 8-7 0 5-3 7-8 7z"/><path d="M12 15c0-3.4-2.5-5-7-5 0 4 2.6 5 7 5z"/></svg>
+            </span>
+            <span class="brand-text"><strong>黑土粮仓科普平台</strong><em>课程设计 · 教学演示</em></span>
+          </a>
+          <p>围绕吉林黑土地保护、梨树模式与智慧农业的静态科普网站，用于静态网站设计课程考核。模拟数据与虚构案例仅用于交互演示。</p>
+        </div>
+        <div>
+          <h4>快速导航</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">黑土概况</a></li>
+            <li><a href="technology.html">保护技术</a></li>
+            <li><a href="smart.html">智慧农业</a></li>
+            <li><a href="data.html">数据看粮</a></li>
+            <li><a href="news.html">资讯案例</a></li>
+            <li><a href="contact.html">预约反馈</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>资料与说明</h4>
+          <ul class="footer-contact">
+            <li><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>吉林省中部黑土区（教学网站，非真实办公地址）</span></li>
+            <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>demo@blacksoil.local（演示邮箱，不会真实发信）</span></li>
+            <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>资料整理截至 2025 年初，以官方最新发布为准</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+        <span>© 2026 黑土粮仓科普平台 · 静态网站设计期末作品</span>
+        <span>HTML + CSS + 原生 JavaScript，无前端框架，可离线打开</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" aria-label="返回顶部">
+    <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+  <script src="../js/main.js"></script>
+</body>
+</html>

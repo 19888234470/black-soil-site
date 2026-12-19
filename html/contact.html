@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>预约反馈 · 黑土粮仓科普平台</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%232e6b3e'/%3E%3Cpath d='M16 24V13M16 15c0-4 3-6 7-6 0 4-3 6-7 6zM16 18c0-3.5-2.6-5.2-6-5.2 0 3.5 2.6 5.2 6 5.2z' stroke='%23fff' stroke-width='1.8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body data-page="contact">
+
+  <div class="topbar">
+    <div class="container">
+      <span>吉林 · 世界黄金玉米带，87% 以上耕地是黑土地</span>
+      <span>静态网站设计课程作品 ｜ 表单仅保存在本机浏览器</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V10"/><path d="M12 12c0-4 3-7 8-7 0 5-3 7-8 7z"/><path d="M12 15c0-3.4-2.5-5-7-5 0 4 2.6 5 7 5z"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>黑土粮仓科普平台</strong>
+          <em>Black Soil Granary · 吉林梨树模式与智慧农业</em>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="展开菜单"><span></span><span></span><span></span></button>
+      <nav class="main-nav">
+        <a data-nav="home" href="../index.html">首页</a>
+        <a data-nav="about" href="about.html">黑土概况</a>
+        <a data-nav="tech" href="technology.html">保护技术</a>
+        <a data-nav="smart" href="smart.html">智慧农业</a>
+        <a data-nav="data" href="data.html">数据看粮</a>
+        <a data-nav="news" href="news.html">资讯案例</a>
+        <a data-nav="contact" href="contact.html">预约反馈</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="../index.html">首页</a> / 预约反馈</div>
+      <h1>农技讲解预约与问题反馈</h1>
+      <p>农户、合作社、同学和老师都可以填写。作为纯静态课程网站，信息不会发送到服务器，只保存在当前浏览器中，方便课堂演示表单交互。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="form-layout">
+        <!-- 表单 -->
+        <div class="form-card reveal">
+          <div class="form-alert" id="formAlert" role="alert"></div>
+          <form id="serviceForm" novalidate>
+            <div class="form-row two">
+              <div data-field="name">
+                <label class="field-label" for="f-name">姓名 / 称呼<span class="req">*</span></label>
+                <input class="form-control" id="f-name" name="name" type="text" placeholder="例如：王师傅 / 李同学" autocomplete="name">
+                <div class="field-error">请输入至少 2 个字符的称呼。</div>
+              </div>
+              <div data-field="phone">
+                <label class="field-label" for="f-phone">手机号码<span class="req">*</span></label>
+                <input class="form-control" id="f-phone" name="phone" type="tel" maxlength="11" placeholder="用于校验格式，不会真实拨打" autocomplete="tel">
+                <div class="field-error">请输入正确的 11 位手机号（1 开头）。</div>
+              </div>
+            </div>
+
+            <div class="form-row two">
+              <div data-field="region">
+                <label class="field-label" for="f-region">所在地区<span class="req">*</span></label>
+                <select class="form-control" id="f-region" name="region">
+                  <option value="">请选择（教学选项）</option>
+                  <option value="长春市">长春市（榆树、农安、德惠等）</option>
+                  <option value="四平市">四平市（梨树、公主岭、双辽等）</option>
+                  <option value="松原市">松原市（前郭、扶余、长岭等）</option>
+                  <option value="白城市">白城市</option>
+                  <option value="吉林市">吉林市</option>
+                  <option value="其他地区">其他 / 省外 / 在校学生</option>
+                </select>
+                <div class="field-error">请选择所在地区。</div>
+              </div>
+              <div data-field="area">
+                <label class="field-label" for="f-area">种植 / 调研面积（亩，选填）</label>
+                <input class="form-control" id="f-area" name="area" type="number" min="0" placeholder="例如：120">
+              </div>
+            </div>
+
+            <div class="form-row" data-field="identity">
+              <span class="field-label">您的身份<span class="req">*</span></span>
+              <div class="choice-group">
+                <label class="choice"><input type="radio" name="identity" value="农户">农户</label>
+                <label class="choice"><input type="radio" name="identity" value="合作社/家庭农场">合作社 / 家庭农场</label>
+                <label class="choice"><input type="radio" name="identity" value="农技人员">农技人员</label>
+                <label class="choice"><input type="radio" name="identity" value="学生/教师">学生 / 教师</label>
+              </div>
+              <div class="field-error">请选择一项身份。</div>
+            </div>
+
+            <div class="form-row" data-field="service">
+              <span class="field-label">感兴趣的内容（可多选）<span class="req">*</span></span>
+              <div class="choice-group">
+                <label class="choice"><input type="checkbox" name="service" value="梨树模式与免耕播种">梨树模式与免耕播种</label>
+                <label class="choice"><input type="checkbox" name="service" value="秸秆还田与施肥">秸秆还田与施肥</label>
+                <label class="choice"><input type="checkbox" name="service" value="智慧农业设备">智慧农业设备</label>
+                <label class="choice"><input type="checkbox" name="service" value="数据可视化与网站制作">数据可视化 / 网站制作</label>
+                <label class="choice"><input type="checkbox" name="service" value="科普讲解与研学">科普讲解 / 研学</label>
+              </div>
+              <div class="field-error">请至少选择一项。</div>
+            </div>
+
+            <div class="form-row" data-field="message">
+              <label class="field-label" for="f-message">具体问题或预约说明（选填，填写需不少于 5 个字）</label>
+              <textarea class="form-control" id="f-message" name="message" placeholder="例如：想了解条带耕作在低洼地块的注意事项，或希望预约一次线上讲解……"></textarea>
+              <div class="field-error">留言太短啦，至少写 5 个字，或直接留空。</div>
+            </div>
+
+            <div style="display:flex;gap:14px;flex-wrap:wrap;">
+              <button class="btn btn-primary" type="submit">提交预约信息</button>
+              <button class="btn btn-ghost" type="reset">清空表单</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- 侧栏 -->
+        <aside class="contact-aside">
+          <div class="info-card reveal">
+            <h3>提交前说明</h3>
+            <div class="info-line">
+              <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <span>本页面没有后端和数据库，刷新或更换浏览器后记录可能不存在，请勿填写真实隐私信息。</span>
+            </div>
+            <div class="info-line">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span>吉林省中部黑土区（教学演示地址，非真实办公地点）</span>
+            </div>
+            <div class="info-line">
+              <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              <span>demo@blacksoil.local（演示邮箱，不会真实发信）</span>
+            </div>
+            <p class="demo-note">如果是真实生产问题，请咨询当地乡镇农技推广站、县农业农村局或科研院校试验站。</p>
+          </div>
+
+          <div class="record-card reveal">
+            <h3>本机提交记录</h3>
+            <div id="recordList"></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-about">
+          <a class="brand" href="../index.html">
+            <span class="brand-mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V10"/><path d="M12 12c0-4 3-7 8-7 0 5-3 7-8 7z"/><path d="M12 15c0-3.4-2.5-5-7-5 0 4 2.6 5 7 5z"/></svg>
+            </span>
+            <span class="brand-text"><strong>黑土粮仓科普平台</strong><em>课程设计 · 教学演示</em></span>
+          </a>
+          <p>围绕吉林黑土地保护、梨树模式与智慧农业的静态科普网站，用于静态网站设计课程考核。模拟数据与虚构案例仅用于交互演示。</p>
+        </div>
+        <div>
+          <h4>快速导航</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">黑土概况</a></li>
+            <li><a href="technology.html">保护技术</a></li>
+            <li><a href="smart.html">智慧农业</a></li>
+            <li><a href="data.html">数据看粮</a></li>
+            <li><a href="news.html">资讯案例</a></li>
+            <li><a href="contact.html">预约反馈</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>资料与说明</h4>
+          <ul class="footer-contact">
+            <li><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>吉林省中部黑土区（教学网站，非真实办公地址）</span></li>
+            <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>demo@blacksoil.local（演示邮箱，不会真实发信）</span></li>
+            <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>资料整理截至 2025 年初，以官方最新发布为准</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+        <span>© 2026 黑土粮仓科普平台 · 静态网站设计期末作品</span>
+        <span>HTML + CSS + 原生 JavaScript，无前端框架，可离线打开</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" aria-label="返回顶部">
+    <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+  <script src="../js/main.js"></script>
+</body>
+</html>
